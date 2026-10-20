@@ -6,6 +6,7 @@ import StackProgress from "./skillProgress/skillProgress";
 import WorkExperience from "./workExperience/WorkExperience";
 import Projects from "./projects/Projects";
 import StartupProject from "./StartupProjects/StartupProject";
+import AiEngineering from "./aiEngineering/AiEngineering";
 import Achievement from "./achievement/Achievement";
 import Blogs from "./blogs/Blogs";
 import Footer from "../components/footer/Footer";
@@ -59,6 +60,7 @@ const Main = () => {
             <WorkExperience />
             <Projects />
             <StartupProject />
+            <AiEngineering />
             <Achievement />
             <Blogs />
             <Talks />

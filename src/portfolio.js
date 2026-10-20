@@ -23,17 +23,16 @@ const greeting = {
   username: "S Mohammed Shameem",
   title: "Hi all, I'm Shameem",
   subTitle: emoji(
-    "With 3+ years in mobile engineering, I specialize in creating high-performance apps using Swift, Kotlin and Flutter. I’m also a gamer and football enthusiast, bringing the same strategic thinking into building scalable, maintainable codebases."
+    "Mobile Software Engineer with 4+ years of experience building production-grade iOS (Swift), Android (Kotlin), and Flutter applications across healthcare, logistics, and e-commerce domains. Passionate about Clean Architecture, performance optimization, wearable health integrations, and delivering reliable user experiences."
   ),
-  resumeLink:
-    "", // Set to empty to hide the button
+  resumeLink: "src/containers/greeting/resume.pdf", // Enabled download button
   displayGreeting: true // Set false to hide this section, defaults to true
 };
 
 // Social Media Links
 
 const socialMediaLinks = {
-  // github: "https://github.com/",
+  github: "https://github.com/smohammedshameem",
   linkedin: "https://www.linkedin.com/in/s-mohammed-shameem-b541a41b7/",
   gmail: "shameemmuhd1@gmail.com",
   // gitlab: "",
@@ -42,8 +41,6 @@ const socialMediaLinks = {
   instagram: "https://www.instagram.com/_mohd__shameem_?igsh=MWk3ZG1raDNoMmZ0cg%3D%3D&utm_source=qr",
   // medium: "https://medium.com/",
   // stackoverflow: "https://stackoverflow.com/",
-  // Instagram, Twitter and Kaggle are also supported in the links!
-  // To customize icons and social links, tweak src/components/SocialMedia
   display: true // Set true to display this section, defaults to false
 };
 
@@ -51,41 +48,36 @@ const socialMediaLinks = {
 
 const skillsSection = {
   title: "What I do",
-  subTitle: "A MULTI-STACK MOBILE DEVELOPER ALWAYS LEARNING THE NEXT BIG THING",
+  subTitle: "MOBILE SOFTWARE ENGINEER · FLUTTER · IOS · ANDROID · BACKEND INTEGRATIONS",
   skills: [
-    emoji("⚡ Build smooth, high-performance apps with Swift, Kotlin & Flutter"),
-    emoji("⚡ Architect clean, scalable systems with MVVM, Clean Architecture & SOLID principles"),
-    emoji("⚡ Real-time features using Firebase (RTDB, Firestore), Google APIs & Push Notifications"),
-    emoji("⚡ Secure payment integrations with Stripe, Razorpay & Cashfree"),
-    emoji("⚡ Advanced maps & location services using Google Maps, MapKit & Core Location"),
-    emoji("⚡ Experience with CI/CD using Fastlane & GitHub Actions"),
-    emoji("⚡ App Store & Play Store deployments with full release management"),
-    emoji("⚡ Third-party SDK integrations: Mux, Firebase Analytics, Crashlytics & more"),
-    emoji("⚡ Performance tuning for speed, low memory usage & minimizing crash rates"),
-    emoji("⚡ Offline functionality, caching, and API reliability handling"),
-    emoji("⚡ End-to-end ownership: development, testing, release & post-production support"),
+    emoji("⚡ Build production-grade, high-performance apps with Swift, Kotlin, and Flutter"),
+    emoji("⚡ Architect clean, scalable systems using MVVM, Clean Architecture, BLoC, Riverpod, Coroutines & Combine"),
+    emoji("⚡ Real-time logistics, geofencing, Google Maps, background synchronization, and battery optimization"),
+    emoji("⚡ Wearables & Healthcare integrations: Apple HealthKit, Android Health Connect, Apple Watch & BLE"),
+    emoji("⚡ Secure payment gateways (Cashfree, Stripe) & regulatory compliance (GDPR, DPDP, PII encryption)"),
+    emoji("⚡ Backend collaboration & API design using FastAPI, PostgreSQL, and Firebase ecosystem"),
+    emoji("⚡ CI/CD automation with Fastlane & GitHub Actions, reducing release overhead by 30–40%"),
+    emoji("⚡ App Store & Google Play release workflows, Crashlytics monitoring & maintaining ~99% crash-free sessions"),
+    emoji("⚡ Leveraging AI-assisted engineering tools (Cursor AI, Claude Code) to accelerate velocity and code quality")
   ],
 
   /* Make Sure to include correct Font Awesome Classname to view your icon
 https://fontawesome.com/icons?d=gallery */
 
   softwareSkills: [
-    { skillName: "Swift/SwiftUI", fontAwesomeClassname: "fab fa-swift" },
-    { skillName: "Kotlin", fontAwesomeClassname: "fas fa-code" },
     { skillName: "Flutter", fontAwesomeClassname: "fab fa-flutter" },
     { skillName: "Dart", fontAwesomeClassname: "fas fa-code" },
-
+    { skillName: "Swift/SwiftUI", fontAwesomeClassname: "fab fa-swift" },
+    { skillName: "Kotlin", fontAwesomeClassname: "fas fa-code" },
+    { skillName: "FastAPI", fontAwesomeClassname: "fab fa-python" },
+    { skillName: "PostgreSQL", fontAwesomeClassname: "fas fa-database" },
     { skillName: "Xcode", fontAwesomeClassname: "fas fa-laptop-code" },
     { skillName: "Android Studio", fontAwesomeClassname: "fas fa-laptop-code" },
-
     { skillName: "REST APIs", fontAwesomeClassname: "fas fa-link" },
-    { skillName: "JSON", fontAwesomeClassname: "fas fa-code" },
-    { skillName: "Postman", fontAwesomeClassname: "fas fa-vial" }, // API testing
-
     { skillName: "Firebase", fontAwesomeClassname: "fas fa-fire" },
-
-    { skillName: "Fastlane", fontAwesomeClassname: "fas fa-rocket" }, // CI/CD
+    { skillName: "Fastlane", fontAwesomeClassname: "fas fa-rocket" },
     { skillName: "Git / GitHub", fontAwesomeClassname: "fab fa-github" },
+    { skillName: "Postman", fontAwesomeClassname: "fas fa-vial" },
     { skillName: "Figma", fontAwesomeClassname: "fab fa-figma" }
   ],
   display: true // Set false to hide this section, defaults to true
@@ -94,46 +86,39 @@ https://fontawesome.com/icons?d=gallery */
 // Education Section
 
 const educationInfo = {
-  display: false, // Set false to hide this section, defaults to true
+  display: true, // Set false to hide this section, defaults to true
   schools: [
-    // {
-    //   schoolName: "Harvard University",
-    //   logo: require("./assets/images/harvardLogo.png"),
-    //   subHeader: "Master of Science in Computer Science",
-    //   duration: "September 2017 - April 2019",
-    //   desc: "Participated in the research of XXX and published 3 papers.",
-    //   descBullets: [
-    //     "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
-    //     "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
-    //   ]
-    // },
-    // {
-    //   schoolName: "Stanford University",
-    //   logo: require("./assets/images/stanfordLogo.png"),
-    //   subHeader: "Bachelor of Science in Computer Science",
-    //   duration: "September 2013 - April 2017",
-    //   desc: "Ranked top 10% in the program. Took courses about Software Engineering, Web Security, Operating Systems, ...",
-    //   descBullets: ["Lorem ipsum dolor sit amet, consectetur adipiscing elit"]
-    // }
+    {
+      schoolName: "Glocal University",
+      logo: require("./assets/images/glocal_logo.svg").default,
+      subHeader: "B.Tech in Computer Science",
+      duration: "2018 – 2022",
+      desc: "Graduated with a strong foundation in computer science, software design principles, and engineering fundamentals.",
+      descBullets: []
+    }
   ]
 };
 
-// Your top 3 proficient stacks/tech experience
+// Your top proficient stacks/tech experience
 
 const techStack = {
   viewSkillBars: true, //Set it to true to show Proficiency Section
   experience: [
     {
-      Stack: "iOS Development (Swift / SwiftUI)",
-      progressPercentage: "98%"
-    },
-    {
-      Stack: "Android Development (Kotlin)",
+      Stack: "Cross-Platform Development (Flutter / Dart)",
       progressPercentage: "95%"
     },
     {
-      Stack: "Cross-Platform Development (Flutter)",
-      progressPercentage: "94%"
+      Stack: "iOS Native Development (Swift / SwiftUI)",
+      progressPercentage: "92%"
+    },
+    {
+      Stack: "Android Native Development (Kotlin / Jetpack)",
+      progressPercentage: "90%"
+    },
+    {
+      Stack: "Backend & Systems (FastAPI / PostgreSQL / Firebase)",
+      progressPercentage: "85%"
     }
   ],
   displayCodersrank: false // Set true to display codersrank badges section need to changes your username in src/containers/skillProgress/skillProgress.js:17:62, defaults to false
@@ -145,21 +130,47 @@ const workExperiences = {
   display: true, //Set it to true to show workExperiences Section
   experience: [
     {
-      role: "Software Engineer",
+      role: "Senior Software Engineer",
       company: "QWY Software",
       companylogo: require("./assets/images/qwy_logo.svg").default,
-      date: "July 2022 – Present",
-      desc: "Building and maintaining multi-platform mobile apps with clean architecture, strong performance, and reliable user experience.",
+      date: "April 2026 – Present",
+      desc: "Leading mobile architecture, system reliability, technical decision-making, and cross-functional delivery across healthcare and logistics platforms.",
       descBullets: [
-        "Developed iOS, Android & Flutter apps (Customer & Partner) for multiple regions",
-        "Integrated payment gateways (Cashfree, Stripe) & implemented real-time tracking",
-        "Improved app load time and crash stability through performance tuning",
-        "Implemented MVVM & clean architecture for scalability across projects",
-        "Handled Mux video tutorials, Firebase services & Google Maps / MapKit",
-        "Managed App Store & Play Store releases and automated builds with Fastlane"
+        "Owned architectural decisions and technical direction across multi-platform mobile systems, standardizing on Clean Architecture, BLoC, Riverpod, and Combine",
+        "Drove production reliability initiatives, achieving 30–40% faster cold starts and maintaining ~99% crash-free sessions via Crashlytics monitoring",
+        "Architected real-time logistics capabilities (Google Maps, geofencing, background synchronization) optimized for battery conservation and variable connectivity",
+        "Mentored junior and mid-level developers, established code review standards, and led sprint planning and production post-mortems",
+        "Led cross-functional collaboration across Product, Design, Backend, and QA to align technical roadmap and ensure reliable release delivery",
+        "Pioneered AI-assisted engineering workflows (Cursor, Claude Code) to accelerate team throughput, code refactoring, and test coverage"
+      ]
+    },
+    {
+      role: "Software Engineer – Mobile",
+      company: "QWY Software",
+      companylogo: require("./assets/images/qwy_logo.svg").default,
+      date: "October 2022 – April 2026",
+      desc: "Independently delivering production features, integrating native platform capabilities, and shipping releases across iOS, Android, and Flutter.",
+      descBullets: [
+        "Independently implemented and shipped end-to-end features across iOS (Swift), Android (Kotlin), and Flutter apps serving 100,000+ active users",
+        "Built and maintained complex native platform channels for Apple HealthKit, Android Health Connect, and background WorkManager synchronization",
+        "Integrated secure payment gateways (Cashfree, Stripe), real-time Firebase databases (Firestore, RTDB), and FCM push notification services",
+        "Diagnosed and resolved critical production issues, memory leaks, and edge-case state desynchronizations under tight release schedules",
+        "Managed the full App Store Connect and Google Play Console release lifecycle, automating beta and production builds with Fastlane"
+      ]
+    },
+    {
+      role: "Software Engineer Trainee",
+      company: "QWY Technologies",
+      companylogo: require("./assets/images/qwy_logo.svg").default,
+      date: "July 2022 – October 2022",
+      desc: "Implemented core UI modules, resolved bugs, and learned mobile architecture and release workflows under senior engineering mentorship.",
+      descBullets: [
+        "Contributed to building and debugging mobile UI features in Swift, Kotlin, and Flutter under senior engineer guidance",
+        "Investigated UI defects, resolved edge-case bugs, and assisted with REST API integration and response validation",
+        "Gained hands-on experience in MVVM and Clean Architecture patterns, Git feature-branch workflows, and peer code reviews",
+        "Assisted in preparing release candidates and learning submission workflows for the App Store and Google Play"
       ]
     }
-    ,
   ]
 };
 
@@ -174,26 +185,60 @@ const openSource = {
 // Some big projects you have worked on
 
 const bigProjects = {
-  title: "Big Projects",
-  subtitle: "COMPANIES I HAVE CONTRIBUTED TO BUILDING THEIR TECHNOLOGY",
+  title: "Key Products",
+  subtitle: "FLAGSHIP APPLICATIONS & SYSTEMS I HAVE ARCHITECTED AND DELIVERED",
   projects: [
     {
+      image: require("./assets/images/logoCarenexs.jpg"),
+      projectName: "CareNexs",
+      projectDesc: "Elderly remote care & digital health platform. Implemented platform channels syncing steps, heart rate, SpO2, HRV, and sleep from Apple Watch and Android Health Connect wearables to remote patient dashboards, alongside DPDP-compliant data architecture, emergency SOS escalation, and service marketplace.",
+      footerLink: []
+    },
+    {
       image: require("./assets/images/logoQwqer.png"),
-      projectName: "QWQER",
-      projectDesc: "Developed and maintained QWQER’s Customer and Delivery Apps — iOS (Swift) and Android (Kotlin), ensuring stable releases, smooth performance, and continuous feature improvements.",
-      footerLink: [
-        //  you can add extra buttons here.
-      ]
+      projectName: "QWQER Customer App",
+      projectDesc: "Hyperlocal delivery platform serving pickup & drop, point-to-point, and grocery delivery with 100,000+ installs. Features real-time order tracking, Google Maps route visualization, and secure UPI/wallet/card payments.",
+      footerLink: []
+    },
+    {
+      image: require("./assets/images/logoQwqer.png"),
+      projectName: "QWQER Partner / Driver App",
+      projectDesc: "Driver and delivery partner application with 100,000+ installs. Handles delivery acceptance, live location broadcasting, route navigation, photo proof-of-delivery, and Cashfree-powered earnings payouts, optimized for extended battery life and low connectivity.",
+      footerLink: []
     },
     {
       image: require("./assets/images/logoYoway.png"),
       projectName: "Yoway",
-      projectDesc: "Developed and maintained Yoway’s Customer and Delivery Apps built in Flutter, ensuring smooth performance, stable releases, and continuous feature improvements.",
-      footerLink: [
-      ]
+      projectDesc: "Enterprise delivery management solution built on Clean Architecture in Flutter. Includes live dispatch tracking, geofencing zone management, and seamless driver operational workflows.",
+      footerLink: []
     }
   ],
   display: true // Set false to hide this section, defaults to true
+};
+
+// AI-Assisted Engineering Section
+
+const aiEngineeringSection = {
+  display: true,
+  title: emoji("AI-Assisted Engineering 🤖"),
+  subtitle:
+    "HOW I LEVERAGE TOOLS LIKE CURSOR AND CLAUDE CODE IN PRODUCTION MOBILE & FULL-STACK WORKFLOWS",
+  caseStudy: {
+    project: "CareNexs Platform",
+    title:
+      "High-Frequency Wearable Telemetry Sync & Native Platform Channel Bridge",
+    tools: ["Cursor", "Claude Code", "Xcode Instruments", "flutter_test", "Android Profiler"],
+    problem:
+      "CareNexs required continuous health telemetry (heart rate, SpO2, sleep, steps) to sync from Apple Watch (Apple HealthKit in Swift) and Wear OS (Android Health Connect in Kotlin) into a unified Flutter Riverpod reactive state pipeline. In low-connectivity or battery-saver environments, continuous raw events caused background execution timeouts, redundant API dispatches, and UI thread stutter.",
+    workflow:
+      "Fed native Android WorkManager configurations, iOS background task lifecycle rules, and existing Dart repository interfaces into Claude Code and Cursor context. Decomposed the task into three distinct phases: (1) native platform-channel event contract definitions, (2) memory-efficient background payload deduplication hashing, and (3) resilient local SQLite caching before batching to the FastAPI backend.",
+    implementation:
+      "Used Cursor to rapidly scaffold typed Kotlin platform channel handlers and Swift Combine publishers, generating boilerplate serialization models. Leveraged Claude Code to trace asynchronous race conditions in Riverpod state notifiers during rapid consecutive health sensor updates, drafting a debounce and stream-throttle layer.",
+    verification:
+      "Wrote unit and widget tests using mocktail and flutter_test to simulate intermittent platform channel responses. Executed manual physical device tests on both iPhone (Apple Watch sync) and Android (Health Connect sync) while profiling background threads and battery draw via Xcode Instruments and Android Profiler to verify zero excessive wake locks.",
+    outcome:
+      "Reduced background sync network payloads by ~35% and eliminated duplicate telemetry events while keeping the app responsive. While AI accelerated boilerplate translation, model serialization, and initial test fixtures, critical engineering judgment was essential for handling OS-level battery throttling, background kill recovery, and native permission edge cases."
+  }
 };
 
 // Achievement Section
@@ -208,9 +253,34 @@ const achievementSection = {
     {
       title: "Bright Minds – 1st Place",
       subtitle:
-        "Awarded 1st Place in the Bright Minds Competition at QWY Software",
+        "Awarded 1st Place in the Bright Minds Competition at QWY Software (Sep 2025).",
+      image: require("./assets/images/qwy_logo.svg").default,
+      footerLink: []
+    },
+
+    {
+      title: "Technology Gem Award",
+      subtitle:
+        "Recognized at QWY Software with the Technology Gem Award for outstanding engineering performance and contributions (Jul 2023).",
       image: require("./assets/images/qwy_logo.svg").default,
       footerLink: [
+        {
+          name: "Award Details",
+          url: "https://drive.google.com/file/d/1u8xeKVojDMzAQ9hYtgDeV8hlZ43SMMBf/view?usp=sharing"
+        }
+      ]
+    },
+
+    {
+      title: "iOS Development Masterclass 2026",
+      subtitle:
+        "Completed iOS masterclass covering SwiftUI, SwiftData, and AI-driven iOS development techniques.",
+      image: require("./assets/images/logoUdemy.svg").default,
+      footerLink: [
+        {
+          name: "View Certificate",
+          url: "https://www.udemy.com/certificate/UC-d68a12b9-5e8a-421c-b5a8-64cd5387c176/"
+        }
       ]
     },
 
@@ -240,20 +310,6 @@ const achievementSection = {
       ]
     },
 
-
-    {
-      title: "Technology Gem Award",
-      subtitle:
-        "Recognized at QWY Software with the Technology Gem Award for outstanding performance and contributions.",
-      image: require("./assets/images/qwy_logo.svg").default,
-      footerLink: [
-        {
-          name: "Award Details",
-          url: "https://drive.google.com/file/d/1u8xeKVojDMzAQ9hYtgDeV8hlZ43SMMBf/view?usp=sharing" // add if available
-        }
-      ]
-    },
-
     {
       title: "Flutter Masterclass Certification",
       subtitle:
@@ -278,19 +334,6 @@ const achievementSection = {
           url: "https://www.udemy.com/certificate/UC-5ffbc279-cd96-4b36-ae88-1d51bedd21ba/"
         }
       ]
-    },
-
-    {
-      title: "iOS Development Masterclass 2025",
-      subtitle:
-        "Completed iOS masterclass covering SwiftUI, SwiftData, and AI-driven iOS development techniques.",
-      image: require("./assets/images/logoUdemy.svg").default,
-      footerLink: [
-        {
-          name: "View Certificate",
-          url: "https://www.udemy.com/certificate/UC-d68a12b9-5e8a-421c-b5a8-64cd5387c176/"
-        }
-      ]
     }
   ],
   display: true // Set false to hide this section, defaults to true
@@ -303,20 +346,7 @@ const blogSection = {
   subtitle:
     "With Love for Developing cool stuff, I love to write and teach others what I have learnt.",
   displayMediumBlogs: "false", // Set true to display fetched medium blogs instead of hardcoded ones
-  blogs: [
-    // {
-    //   url: "https://blog.usejournal.com/create-a-google-assistant-action-and-win-a-google-t-shirt-and-cloud-credits-4a8d86d76eae",
-    //   title: "Win a Google Assistant Tshirt and $200 in Google Cloud Credits",
-    //   description:
-    //     "Do you want to win $200 and Google Assistant Tshirt by creating a Google Assistant Action in less then 30 min?"
-    // },
-    // {
-    //   url: "https://medium.com/@saadpasta/why-react-is-the-best-5a97563f423e",
-    //   title: "Why REACT is The Best?",
-    //   description:
-    //     "React is a JavaScript library for building User Interface. It is maintained by Facebook and a community of individual developers and companies."
-    // }
-  ],
+  blogs: [],
   display: false // Set false to hide this section, defaults to true
 };
 
@@ -327,15 +357,7 @@ const talkSection = {
   subtitle: emoji(
     "I LOVE TO SHARE MY LIMITED KNOWLEDGE AND GET A SPEAKER BADGE 😅"
   ),
-
-  talks: [
-    // {
-    //   title: "Build Actions For Google Assistant",
-    //   subtitle: "Codelab at GDG DevFest Karachi 2019",
-    //   slides_url: "https://bit.ly/saadpasta-slides",
-    //   event_url: "https://www.facebook.com/events/2339906106275053/"
-    // }
-  ],
+  talks: [],
   display: false // Set false to hide this section, defaults to true
 };
 
@@ -344,11 +366,6 @@ const talkSection = {
 const podcastSection = {
   title: emoji("Podcast 🎙️"),
   subtitle: "I LOVE TO TALK ABOUT MYSELF AND TECHNOLOGY",
-
-  // Please Provide with Your Podcast embeded Link
-  // podcast: [
-  //   "https://anchor.fm/codevcast/embed/episodes/DevStory---Saad-Pasta-from-Karachi--Pakistan-e9givv/a-a15itvo"
-  // ],
   display: false // Set false to hide this section, defaults to true
 };
 
@@ -356,8 +373,6 @@ const podcastSection = {
 const resumeSection = {
   title: "Resume",
   subtitle: "Feel free to download my resume",
-
-  // Please Provide with Your Podcast embeded Link
   display: true // Set false to hide this section, defaults to true
 };
 
@@ -372,7 +387,7 @@ const contactInfo = {
 // Twitter Section
 
 const twitterDetails = {
-  userName: "twitter", //Replace "twitter" with your twitter username without @
+  userName: "twitter",
   display: false // Set true to display this section, defaults to false
 };
 
@@ -396,5 +411,6 @@ export {
   contactInfo,
   twitterDetails,
   isHireable,
-  resumeSection
+  resumeSection,
+  aiEngineeringSection
 };

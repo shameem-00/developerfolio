@@ -65,7 +65,7 @@ export default function StartupProject() {
                     >
                       {project.projectDesc}
                     </p>
-                    {project.footerLink ? (
+                    {project.footerLink && project.footerLink.length > 0 ? (
                       <div className="project-card-footer">
                         {project.footerLink.map((link, i) => {
                           return (

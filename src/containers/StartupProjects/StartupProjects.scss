@@ -2,30 +2,44 @@
 
 .card-image {
   max-width: 100%;
-  height: 250px;
-  width: 250px;  
+  max-height: 100%;
+  height: auto;
+  width: auto;
+  object-fit: contain;
+  border-radius: 8px;
 }
+
 .card-title {
   color: $titleColor;
   font-size: 22px;
-  line-height: 24px;
+  line-height: 26px;
   font-weight: 700;
   margin: 15px 0 0 0;
+  min-height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
 }
+
 .card-subtitle {
   color: $cardSubtitle;
-  font-size: 17px;
-  line-height: 1.5rem;
+  font-size: 15px;
+  line-height: 1.55rem;
+  margin-top: 10px;
 }
+
 .project-card {
   display: flex;
   flex-direction: column;
   background-color: $lightBackground2;
   padding: 1.5rem;
-  border-radius: 10px;
+  border-radius: 12px;
   border: 1px solid $lightBorder1;
-  justify-content: center;
+  justify-content: flex-start;
+  height: 100%;
 }
+
 .project-card-light {
   box-shadow: $lightBoxShadowDark 0px 10px 30px -15px;
   -webkit-transition: all 0.3s ease;
@@ -42,20 +56,30 @@
 
 .project-detail {
   text-align: center;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
 }
+
 .project-card-light:hover {
   box-shadow: $lightBoxShadowDark 0px 20px 30px -10px;
 }
+
 .project-card-dark:hover {
   box-shadow: 0px 20px 30px -10px $darkBoxShadow;
 }
+
 .project-image {
   position: relative;
-  height: 250px;
+  height: 220px;
   overflow: hidden;
   display: flex;
   justify-content: center;
   align-items: center;
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
 
 .projects-container {

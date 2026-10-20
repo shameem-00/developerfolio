@@ -33,11 +33,12 @@ export default function Greeting() {
             loop={Infinity}
             wrapper="span"
             steps={[
-              "iOS Developer", 1500,
-              "Android Developer", 1500,
+              "Senior Software Engineer", 1500,
+              "Mobile Software Engineer", 1500,
               "Flutter Developer", 1500,
-              "Mobile App Developer", 1500,
-              "Software Engineer", 1500,
+              "iOS (Swift) Developer", 1500,
+              "Android (Kotlin) Developer", 1500,
+              "Full-Stack Mobile Engineer", 1500,
             ]}
           />
         </div>
